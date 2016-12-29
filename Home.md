@@ -1,7 +1,7 @@
 Welcome to the smart_shrine wiki!
 # スケジュール
 ## 1月
-環境構築
+* 環境構築
 1. xcode
 2. homebrew
 3. github
