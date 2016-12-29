@@ -5,7 +5,7 @@ Welcome to the smart_shrine wiki!
 * 環境構築
 
 1. xcode
-2. homebrew
+1. homebrew
 github
 nvm + node.jsのインストール
 http://qiita.com/dribble13/items/e895208727c85ef9bc52
